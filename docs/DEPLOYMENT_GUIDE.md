@@ -2,24 +2,19 @@
 
 ## GitHub Pages
 
-Create a public repository:
+This project is published from the public repository:
 
 ```text
-rishi-vanilla-portfolio
+https://github.com/Rishithecodestarter1/rishi-vanilla-portfolio
 ```
 
-Commands:
+Live URL:
 
-```bash
-git init
-git add .
-git commit -m "chore: initialize vanilla portfolio"
-git branch -M main
-git remote add origin https://github.com/Rishithecodestarter1/rishi-vanilla-portfolio.git
-git push -u origin main
+```text
+https://rishithecodestarter1.github.io/rishi-vanilla-portfolio/
 ```
 
-Then:
+For a fresh setup, configure GitHub Pages like this:
 
 1. Open the GitHub repository.
 2. Go to Settings.
@@ -30,11 +25,7 @@ Then:
 7. Save.
 8. Wait for the GitHub Pages URL.
 
-Expected URL:
-
-```text
-https://Rishithecodestarter1.github.io/rishi-vanilla-portfolio/
-```
+Push updates to `main`; GitHub Pages will publish the static files from the repository root.
 
 ## Netlify
 
@@ -61,3 +52,4 @@ https://Rishithecodestarter1.github.io/rishi-vanilla-portfolio/
 - Open the live link.
 - Test navigation, theme toggle, filters, search, certificate links, resume link, and contact fallback.
 - Update project live demo links in `js/data.js` only after each demo is real.
+- Keep public assets limited to the safe `portfolio-submission` files and do not upload unrelated private documents.

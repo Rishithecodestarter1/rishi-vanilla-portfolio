@@ -15,7 +15,7 @@ body {
   margin: 0;
   color: var(--text-body);
   background: var(--page-bg);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
   line-height: 1.6;
   transition:
     color var(--transition-normal),
@@ -44,6 +44,11 @@ textarea {
 
 button {
   cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
 }
 
 ul,

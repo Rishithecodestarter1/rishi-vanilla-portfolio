@@ -99,17 +99,26 @@ function renderContactDetails() {
 
   container.innerHTML = `
     <article class="contact-item">
-      <h3>Email</h3>
-      <p><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a></p>
-      <button class="copy-button" type="button" data-copy-email>Copy Email</button>
+      <span class="contact-icon" aria-hidden="true">@</span>
+      <div class="contact-item-body">
+        <h3>Email</h3>
+        <p><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a></p>
+        <button class="copy-button" type="button" data-copy-email>Copy Email</button>
+      </div>
     </article>
     <article class="contact-item">
-      <h3>Phone</h3>
-      <p><a class="contact-link" href="${profile.phoneHref}">${profile.phone}</a></p>
+      <span class="contact-icon" aria-hidden="true">Ph</span>
+      <div class="contact-item-body">
+        <h3>Phone</h3>
+        <p><a class="contact-link" href="${profile.phoneHref}">${profile.phone}</a></p>
+      </div>
     </article>
     <article class="contact-item">
-      <h3>Location</h3>
-      <p>${profile.location}</p>
+      <span class="contact-icon" aria-hidden="true">Loc</span>
+      <div class="contact-item-body">
+        <h3>Location</h3>
+        <p>${profile.location}</p>
+      </div>
     </article>
   `;
 }

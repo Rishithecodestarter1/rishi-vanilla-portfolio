@@ -80,19 +80,20 @@
       <section class="hero-section section-block" id="home" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="section-label">Hi, I'm Rishi Nandan Choudhary.</p>
-            <h1 id="hero-title">Backend-leaning Full-Stack Developer</h1>
+            <p class="hero-greeting">Hi, I'm</p>
+            <h1 id="hero-title">Rishi Nandan Choudhary</h1>
+            <h2>Backend-leaning Full-Stack Developer</h2>
             <p class="hero-description">
               I build responsive web interfaces, REST APIs, authentication flows, and practical full-stack projects. I am focused on writing readable code, improving my fundamentals, testing my work, and building projects that solve real problems.
             </p>
+
+            <div class="social-links" data-social-links aria-label="Social links"></div>
 
             <div class="hero-actions" aria-label="Hero actions">
               <a class="primary-button" href="#projects">View Projects</a>
               <a class="secondary-button" href="assets/certificates/resume.pdf" download="Rishi-Nandan-Choudhary-Resume.pdf" data-check-file data-missing-text="Resume File To Be Added">Download Resume</a>
               <a class="secondary-button" href="#contact">Contact Me</a>
             </div>
-
-            <div class="social-links" data-social-links aria-label="Social links"></div>
           </div>
 
           <figure class="hero-photo-card">
@@ -101,25 +102,35 @@
         </div>
       </section>
 
-      <section class="section-block" id="about" aria-labelledby="about-title">
-        <div class="container about-grid">
+      <section class="section-block about-section" id="about" aria-labelledby="about-title">
+        <div class="container">
           <div class="section-heading">
             <p class="section-label">About</p>
             <h2 id="about-title">Learning by building practical projects.</h2>
           </div>
-          <div class="about-content">
-            <p>
-              I am a Computer Science graduate rebuilding my software development career through practical full-stack projects. I enjoy learning by building small, understandable features and improving them step by step.
-            </p>
-            <p>
-              My current focus is HTML, CSS, JavaScript, React fundamentals, Node.js, Express.js, MongoDB, REST APIs, authentication, clean UI, Git/GitHub, and testing basics.
-            </p>
-            <p>
-              I also have interest in QA workflows and Gen AI tools because they help me think more clearly about product quality, debugging, and faster development.
-            </p>
-            <div class="info-list">
-              <p><strong>Languages:</strong> Hindi, English, Chhattisgarhi, Bhojpuri</p>
-              <p><strong>Interests:</strong> Badminton, gaming, learning, travelling</p>
+
+          <div class="about-grid">
+            <figure class="about-photo-card">
+              <img src="assets/images/profile.jpeg" alt="Rishi Nandan Choudhary smiling profile photo" class="about-photo" width="960" height="1280" />
+            </figure>
+
+            <div class="about-content">
+              <h3>Practical full-stack learner with a backend focus.</h3>
+              <p>
+                I am a Computer Science graduate rebuilding my software development career through practical full-stack projects. I enjoy learning by building small, understandable features and improving them step by step.
+              </p>
+              <p>
+                My current focus is HTML, CSS, JavaScript, React fundamentals, Node.js, Express.js, MongoDB, REST APIs, authentication, clean UI, Git/GitHub, and testing basics.
+              </p>
+              <p>
+                I also have interest in QA workflows and Gen AI tools because they help me think more clearly about product quality, debugging, and faster development.
+              </p>
+              <div class="info-list">
+                <p><strong>Location:</strong> Bengaluru, Karnataka, India</p>
+                <p><strong>Languages:</strong> Hindi, English, Chhattisgarhi, Bhojpuri</p>
+                <p><strong>Interests:</strong> Badminton, gaming, learning, travelling</p>
+              </div>
+              <a class="secondary-button about-resume" href="assets/certificates/resume.pdf" download="Rishi-Nandan-Choudhary-Resume.pdf" data-check-file data-missing-text="Resume File To Be Added">Download Resume</a>
             </div>
           </div>
         </div>
@@ -175,12 +186,14 @@
       </section>
 
       <section class="section-block section-contact" id="contact" aria-labelledby="contact-title">
-        <div class="container contact-grid">
-          <div>
-            <div class="section-heading">
-              <p class="section-label">Contact</p>
-              <h2 id="contact-title">Let's connect about work, projects, or feedback.</h2>
-            </div>
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">Contact</p>
+            <h2 id="contact-title">Let's connect about work, projects, or feedback.</h2>
+          </div>
+
+          <div class="contact-grid">
+            <div>
             <div class="contact-details" data-contact-details></div>
           </div>
 
@@ -214,6 +227,7 @@
             <button class="primary-button submit-button" type="submit" data-submit-button>Send Message</button>
             <p class="form-message" data-form-message role="status" aria-live="polite"></p>
           </form>
+          </div>
         </div>
       </section>
     </main>
@@ -230,7 +244,11 @@
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
-        <p>&copy; <span data-current-year>2026</span> Rishi Nandan Choudhary.</p>
+        <div class="footer-actions">
+          <a class="text-link" href="assets/certificates/resume.pdf" download="Rishi-Nandan-Choudhary-Resume.pdf" data-check-file data-missing-text="Resume File To Be Added">Resume</a>
+          <a class="text-link" href="mailto:rishinandan128@gmail.com">Email</a>
+          <p>&copy; <span data-current-year>2026</span> Rishi Nandan Choudhary.</p>
+        </div>
       </div>
     </footer>
 

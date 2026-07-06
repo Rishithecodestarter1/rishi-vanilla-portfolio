@@ -30,7 +30,9 @@ function renderSocialLinks() {
   socialLinks.forEach((link) => {
     const anchor = document.createElement("a");
     anchor.href = link.href;
-    anchor.textContent = link.label;
+    anchor.textContent = link.icon || link.label;
+    anchor.setAttribute("aria-label", link.label);
+    anchor.title = link.label;
 
     if (link.external) {
       anchor.target = "_blank";
@@ -80,6 +82,14 @@ function renderServices() {
     const card = document.createElement("article");
     card.className = "service-card";
 
+    if (service.icon) {
+      const icon = document.createElement("span");
+      icon.className = "card-icon";
+      icon.textContent = service.icon;
+      icon.setAttribute("aria-hidden", "true");
+      card.appendChild(icon);
+    }
+
     const title = document.createElement("h3");
     title.textContent = service.title;
 
@@ -112,6 +122,11 @@ function renderCertifications() {
     issuer.textContent = certification.issuer;
 
     card.append(title, issuer);
+
+    if (certification.category) {
+      const category = createBadge(certification.category, "category-badge");
+      card.appendChild(category);
+    }
 
     if (certification.file) {
       const link = document.createElement("a");
@@ -188,7 +203,7 @@ function createProjectCard(project) {
     liveDemo.href = project.liveDemo;
     liveDemo.target = "_blank";
     liveDemo.rel = "noopener noreferrer";
-    liveDemo.textContent = "Live Demo";
+    liveDemo.textContent = project.liveLabel && project.liveLabel !== "Live Demo Coming Soon" ? project.liveLabel : "Live Demo";
     actions.appendChild(liveDemo);
   } else {
     const liveFallback = document.createElement("span");

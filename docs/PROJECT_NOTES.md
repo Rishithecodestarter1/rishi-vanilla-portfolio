@@ -18,6 +18,7 @@ This portfolio avoids frameworks so the fundamentals are easy to explain in inte
 - Search and filtering
 - Responsive layout
 - Accessibility states such as `aria-expanded` and `aria-live`
+- Translating an older static portfolio design into a cleaner modular vanilla implementation
 
 ## Files To Explain In Interviews
 
@@ -34,3 +35,4 @@ This portfolio avoids frameworks so the fundamentals are easy to explain in inte
 - Keep planned work marked as planned.
 - Link certificates only when the files exist.
 - Keep project descriptions clear enough for a recruiter to scan quickly.
+- Use only public-safe files from `portfolio-submission`; keep private personal documents out of the repository.

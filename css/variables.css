@@ -1,8 +1,12 @@
 :root {
   --page-bg: #f7f9fc;
+  --page-background: var(--page-bg);
   --section-bg: #ffffff;
+  --section-background: var(--section-bg);
   --card-bg: #eef3f9;
+  --card-background: var(--card-bg);
   --header-bg: rgba(247, 249, 252, 0.94);
+  --header-background: var(--header-bg);
 
   --text-heading: #162033;
   --text-body: #334155;
@@ -12,7 +16,11 @@
   --brand-color: #2563eb;
   --brand-dark: #1d4ed8;
   --brand-soft: #dbeafe;
+  --brand-color-soft: var(--brand-soft);
+  --brand-gradient: linear-gradient(135deg, #2563eb, #1d4ed8);
   --accent-color: #0f766e;
+  --button-text: #ffffff;
+
   --warning-soft: #fef3c7;
   --warning-text: #92400e;
   --success-soft: #dcfce7;
@@ -22,19 +30,31 @@
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
+  --radius-pill: 999px;
+  --item-radius: 12px;
+  --panel-radius: 24px;
 
   --shadow-soft: 0 16px 36px rgba(37, 99, 235, 0.12);
+  --shadow-card: 0 12px 28px rgba(22, 32, 51, 0.08);
   --transition-fast: 0.2s ease;
   --transition-normal: 0.35s ease;
+  --smooth-transition: all 0.35s ease;
+
   --max-width: 1120px;
+  --container-width: 1120px;
+  --section-padding: 5.5rem 0;
   --header-height: 76px;
 }
 
 body.dark-theme {
   --page-bg: #0b1220;
+  --page-background: var(--page-bg);
   --section-bg: #111827;
+  --section-background: var(--section-bg);
   --card-bg: #172033;
+  --card-background: var(--card-bg);
   --header-bg: rgba(11, 18, 32, 0.94);
+  --header-background: var(--header-bg);
 
   --text-heading: #f8fafc;
   --text-body: #cbd5e1;
@@ -42,8 +62,12 @@ body.dark-theme {
 
   --line-color: #273449;
   --brand-color: #60a5fa;
-  --brand-dark: #3b82f6;
+  --brand-dark: #93c5fd;
   --brand-soft: rgba(96, 165, 250, 0.14);
+  --brand-color-soft: var(--brand-soft);
+  --brand-gradient: linear-gradient(135deg, #60a5fa, #3b82f6);
   --accent-color: #2dd4bf;
+
   --shadow-soft: 0 16px 36px rgba(0, 0, 0, 0.28);
+  --shadow-card: 0 12px 28px rgba(0, 0, 0, 0.22);
 }

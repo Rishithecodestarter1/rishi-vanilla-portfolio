@@ -8,11 +8,27 @@
 
   .hero-grid {
     min-height: auto;
-    padding: 3rem 0 1rem;
+    padding: 0;
+    text-align: center;
+  }
+
+  .hero-copy {
+    order: 2;
   }
 
   .hero-photo-card {
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .about-photo-card {
     max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .social-links,
+  .hero-actions {
+    justify-content: center;
   }
 
   .nav-links {
@@ -23,7 +39,7 @@
     overflow-y: auto;
     padding: 0.75rem;
     border: 1px solid var(--line-color);
-    border-radius: var(--radius-sm);
+    border-radius: var(--panel-radius);
     background: var(--section-bg);
     box-shadow: var(--shadow-soft);
   }
@@ -78,6 +94,10 @@
     grid-template-columns: 1fr;
   }
 
+  .contact-form {
+    grid-template-columns: 1fr;
+  }
+
   .site-footer {
     text-align: left;
   }
@@ -98,5 +118,17 @@
   .service-card,
   .certificate-card {
     padding: 1rem;
+  }
+
+  .primary-button,
+  .secondary-button,
+  .submit-button,
+  .about-resume {
+    width: 100%;
+  }
+
+  .submit-button,
+  .about-resume {
+    justify-self: stretch;
   }
 }

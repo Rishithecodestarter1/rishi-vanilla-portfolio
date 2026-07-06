@@ -16,21 +16,25 @@ window.PortfolioData = {
   socialLinks: [
     {
       label: "GitHub",
+      icon: "GH",
       href: "https://github.com/Rishithecodestarter1",
       external: true,
     },
     {
       label: "LinkedIn",
+      icon: "in",
       href: "https://www.linkedin.com/in/rishinandanchoudhary/",
       external: true,
     },
     {
       label: "Email",
+      icon: "@",
       href: "mailto:rishinandan128@gmail.com",
       external: false,
     },
     {
       label: "Phone",
+      icon: "Ph",
       href: "tel:+919993329032",
       external: false,
     },
@@ -66,31 +70,37 @@ window.PortfolioData = {
 
   services: [
     {
+      icon: "UI",
       title: "Frontend Development",
       description:
         "Responsive websites and clean user interfaces using HTML, CSS, JavaScript, and React fundamentals.",
     },
     {
+      icon: "API",
       title: "Backend API Development",
       description:
         "REST API development with Node.js, Express.js, MongoDB, JWT authentication, and clean route structure.",
     },
     {
+      icon: "FS",
       title: "Full-Stack Project Building",
       description:
         "End-to-end project building with frontend, backend, database, authentication, and documentation.",
     },
     {
+      icon: "QA",
       title: "Manual Testing and QA Support",
       description:
         "Test cases, bug reporting, defect tracking, API testing, and quality-focused feedback.",
     },
     {
+      icon: "WEB",
       title: "Portfolio and Landing Page Development",
       description:
         "Simple, responsive, recruiter-friendly websites for students, beginners, and small projects.",
     },
     {
+      icon: "AI",
       title: "AI-Assisted Productivity Workflows",
       description:
         "Using Gen AI tools carefully for planning, documentation, debugging, and learning support.",
@@ -101,26 +111,31 @@ window.PortfolioData = {
     {
       title: "Executive PG in AI-Powered Full Stack Development",
       issuer: "IIT Bangalore / IIIT-B related learning",
+      category: "Full Stack and AI",
       file: "assets/certificates/cert-iit-bangalore.jpg",
     },
     {
       title: "B.Tech in Computer Science",
       issuer: "Chhattisgarh Swami Vivekanand Technical University",
+      category: "Degree",
       file: "assets/certificates/degree-certificate.pdf",
     },
     {
       title: "Software Testing and Database Training",
       issuer: "QSpiders, Bengaluru",
+      category: "Testing",
       file: "assets/certificates/cert-qspiders.jpg",
     },
     {
       title: "Full-Stack Web Development Internship",
       issuer: "Unified Mentor",
+      category: "Internship",
       file: "assets/certificates/cert-unified-mentor.jpg",
     },
     {
       title: "Agile and Scrum Fundamentals",
       issuer: "Coursera",
+      category: "Agile",
       file: "assets/certificates/cert-agile-scrum.jpg",
     },
   ],
@@ -227,8 +242,8 @@ window.PortfolioData = {
         "A responsive portfolio website built to present my skills, projects, certificates, contact details, and career direction in a clean recruiter-friendly format.",
       techStack: ["HTML5", "CSS3", "Vanilla JavaScript", "GitHub Pages"],
       github: "https://github.com/Rishithecodestarter1/rishi-vanilla-portfolio",
-      liveDemo: "",
-      liveLabel: "Add after deployment",
+      liveDemo: "https://rishithecodestarter1.github.io/rishi-vanilla-portfolio/",
+      liveLabel: "Live Portfolio",
       learningPoints: [
         "Responsive design",
         "DOM manipulation",
@@ -240,7 +255,7 @@ window.PortfolioData = {
     {
       title: "BhashaSub - YouTube Subtitle Generator",
       category: "Planned",
-      status: "Planned",
+      status: "Planned / In Progress",
       description:
         "A planned full-stack project where users can paste a YouTube video link or upload/paste transcript text, then generate subtitles in Indian languages and export SRT/VTT/TXT files.",
       techStack: ["HTML", "CSS", "JavaScript", "Node.js", "AI transcription/translation provider", "Subtitle export"],

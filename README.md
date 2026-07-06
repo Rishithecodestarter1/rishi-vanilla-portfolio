@@ -2,23 +2,33 @@
 
 A recruiter-friendly static portfolio for **Rishi Nandan Choudhary**, built with only HTML5, CSS3, Vanilla JavaScript, Git, and static deployment.
 
-Live demo: `https://Rishithecodestarter1.github.io/rishi-vanilla-portfolio/`
+Live demo: `https://rishithecodestarter1.github.io/rishi-vanilla-portfolio/`
 
 ![Portfolio preview](assets/images/site-preview.png)
 
 ## Features
 
-- Semantic HTML sections for hero, about, skills, services, certifications, projects, contact, and footer
+- One-page portfolio with hero, about, skills, services, certifications, projects, contact, and footer sections
+- Visual style based on the original `portfolio-submission` design: blue/white palette, soft cards, rounded profile image panels, and clean section spacing
 - Light/dark theme toggle with localStorage
-- Mobile menu with Escape key support
+- Accessible mobile menu with Escape key support
 - Data-driven skills, services, certifications, and project cards
 - Project category filters and live search
 - Contact form validation with Formspree-ready setup and mailto fallback
-- Copy email button
-- Active navigation link on scroll
-- Back-to-top button
+- Copy email button, active navigation link on scroll, and back-to-top button
 - SEO metadata, Open Graph, Twitter card, JSON-LD, robots, and sitemap
-- No React, Vite, Tailwind, Bootstrap, jQuery, TypeScript, or build step
+- No React, Vite, Tailwind, Bootstrap, jQuery, TypeScript, CDN icon library, or build step
+
+## Source Assets And Privacy
+
+The public assets come from the safe old portfolio folder, `portfolio-submission`:
+
+- `profile.jpeg`
+- `resume.pdf`
+- Degree certificate
+- Four training/certificate images
+
+Private files outside `portfolio-submission` are intentionally excluded. The portfolio uses city-level location only and does not publish a full residential address.
 
 ## Tech Stack
 
@@ -32,63 +42,49 @@ Live demo: `https://Rishithecodestarter1.github.io/rishi-vanilla-portfolio/`
 
 ```text
 rishi-vanilla-portfolio/
-├── index.html
-├── README.md
-├── LICENSE
-├── .gitignore
-├── robots.txt
-├── sitemap.xml
-├── css/
-│   ├── variables.css
-│   ├── base.css
-│   ├── layout.css
-│   ├── components.css
-│   ├── responsive.css
-│   └── styles.css
-├── js/
-│   ├── data.js
-│   ├── main.js
-│   ├── theme.js
-│   ├── menu.js
-│   ├── projects.js
-│   ├── contact.js
-│   └── utils.js
-├── assets/
-│   ├── images/
-│   │   ├── profile.jpeg
-│   │   ├── site-preview.png
-│   │   └── projects/
-│   ├── icons/
-│   │   └── favicon.svg
-│   └── certificates/
-└── docs/
-    ├── PROJECT_NOTES.md
-    └── DEPLOYMENT_GUIDE.md
+|-- index.html
+|-- README.md
+|-- LICENSE
+|-- .gitignore
+|-- robots.txt
+|-- sitemap.xml
+|-- css/
+|   |-- variables.css
+|   |-- base.css
+|   |-- layout.css
+|   |-- components.css
+|   |-- responsive.css
+|   `-- styles.css
+|-- js/
+|   |-- data.js
+|   |-- main.js
+|   |-- theme.js
+|   |-- menu.js
+|   |-- projects.js
+|   |-- contact.js
+|   `-- utils.js
+|-- assets/
+|   |-- images/
+|   |-- icons/
+|   `-- certificates/
+`-- docs/
+    |-- PROJECT_NOTES.md
+    `-- DEPLOYMENT_GUIDE.md
 ```
 
 ## Run Locally
 
-Option 1: open `index.html` directly in a browser.
-
-Option 2: use the VS Code Live Server extension.
-
-Option 3: use Python:
+Open `index.html` directly, use VS Code Live Server, or run any static server from the project root.
 
 ```bash
 python -m http.server 5173
 ```
 
-Then open:
+Then open `http://localhost:5173`.
 
-```text
-http://localhost:5173
-```
+## Customize Content
 
-## Customize Projects
-
-Edit `js/data.js`.
-
-Each project has a title, category, status, description, tech stack, GitHub link, live demo value, and learning points. Keep `liveDemo` empty if the project is not deployed yet.
+Edit `js/data.js` to update profile details, skills, services, certifications, and projects. Keep `liveDemo` empty unless a real deployed project URL exists.
 
 ## Connect Formspree
 
@@ -104,20 +100,10 @@ with your Formspree endpoint. If it stays empty, the form opens a prefilled emai
 
 GitHub Pages, Netlify, and Vercel steps are in [docs/DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md).
 
-## Learning Notes
-
-This project is intentionally simple and readable. It shows the fundamentals behind modern frontend work: semantic HTML, clean CSS, DOM rendering, event handling, form validation, accessibility, and static deployment.
-
-## Future Improvements
-
-- Add real project screenshots after each project has a polished deployed version
-- Add a connected Formspree endpoint
-- Add Lighthouse screenshots to the README
-- Add a small changelog for future portfolio updates
-
 ## Interview Talking Points
 
 - The site does not need a build tool because it is a static website.
 - Repeated sections are rendered from `js/data.js`, which makes updates safer.
+- The visual design follows the older portfolio while the interactions are implemented with cleaner vanilla JavaScript.
 - The contact form is honest: it opens email unless a real static form endpoint is connected.
 - Theme preference is saved in localStorage and restored after refresh.
