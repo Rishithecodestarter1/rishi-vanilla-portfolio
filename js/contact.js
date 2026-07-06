@@ -60,6 +60,35 @@ function showFormMessage(message, isError = false) {
   formMessage.classList.toggle("is-error", isError);
 }
 
+function buildMailtoUrl(values) {
+  const { profile } = window.PortfolioData;
+  const body = [
+    `Hi Rishi,`,
+    "",
+    values.message,
+    "",
+    `From: ${values.name}`,
+    `Email: ${values.email}`,
+  ].join("\n");
+
+  return `mailto:${profile.email}?subject=${encodeURIComponent(values.subject)}&body=${encodeURIComponent(body)}`;
+}
+
+async function submitToFormspree(values) {
+  const response = await fetch(FORMSPREE_ENDPOINT, {
+    method: "POST",
+    headers: {
+      Accept: "application/json",
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(values),
+  });
+
+  if (!response.ok) {
+    throw new Error("Form service did not accept the message.");
+  }
+}
+
 function renderContactDetails() {
   const { profile } = window.PortfolioData;
   const container = document.querySelector("[data-contact-details]");
@@ -93,7 +122,7 @@ function initContactForm() {
     return;
   }
 
-  form.addEventListener("submit", (event) => {
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
     clearFieldErrors();
     showFormMessage("");
@@ -115,7 +144,18 @@ function initContactForm() {
       submitButton.disabled = true;
     }
 
-    showFormMessage("Validation passed. Preparing your message...");
+    try {
+      if (FORMSPREE_ENDPOINT) {
+        await submitToFormspree(values);
+        showFormMessage("Message sent through the connected form service.");
+        form.reset();
+      } else {
+        window.location.href = buildMailtoUrl(values);
+        showFormMessage("Opening your email app with the message ready to send.");
+      }
+    } catch (error) {
+      showFormMessage("Something went wrong. Please email me directly.", true);
+    }
 
     if (submitButton) {
       submitButton.disabled = false;
