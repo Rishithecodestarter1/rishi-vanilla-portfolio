@@ -210,8 +210,92 @@ function renderProjects(projectsToRender = window.PortfolioData.projects) {
   projectsToRender.forEach((project) => grid.appendChild(createProjectCard(project)));
 }
 
+function projectMatchesSearch(project, keyword) {
+  if (!keyword) {
+    return true;
+  }
+
+  const haystack = [
+    project.title,
+    project.category,
+    project.status,
+    project.description,
+    ...project.techStack,
+    ...project.learningPoints,
+  ]
+    .join(" ")
+    .toLowerCase();
+
+  return haystack.includes(keyword.toLowerCase());
+}
+
+function initProjectFilters() {
+  const { projects } = window.PortfolioData;
+  const filterContainer = document.querySelector("[data-filter-buttons]");
+  const searchInput = document.querySelector("[data-project-search]");
+  const countLabel = document.querySelector("[data-project-count]");
+  const emptyState = document.querySelector("[data-project-empty]");
+  const categories = ["All", "Full Stack", "Backend", "Frontend", "QA", "Planned"];
+  let activeCategory = "All";
+
+  if (!filterContainer || !searchInput) {
+    renderProjects(projects);
+    return;
+  }
+
+  function updateProjects() {
+    const keyword = searchInput.value.trim();
+    const filteredProjects = projects.filter((project) => {
+      const matchesCategory = activeCategory === "All" || project.category === activeCategory;
+      return matchesCategory && projectMatchesSearch(project, keyword);
+    });
+
+    renderProjects(filteredProjects);
+
+    if (countLabel) {
+      countLabel.textContent = `Showing ${filteredProjects.length} of ${projects.length} projects`;
+    }
+
+    if (emptyState) {
+      emptyState.hidden = filteredProjects.length > 0;
+    }
+  }
+
+  filterContainer.innerHTML = "";
+
+  categories.forEach((category) => {
+    const button = document.createElement("button");
+    button.className = "filter-button";
+    button.type = "button";
+    button.textContent = category;
+    button.setAttribute("aria-pressed", category === activeCategory ? "true" : "false");
+
+    if (category === activeCategory) {
+      button.classList.add("is-active");
+    }
+
+    button.addEventListener("click", () => {
+      activeCategory = category;
+
+      filterContainer.querySelectorAll(".filter-button").forEach((filterButton) => {
+        const isActive = filterButton.textContent === activeCategory;
+        filterButton.classList.toggle("is-active", isActive);
+        filterButton.setAttribute("aria-pressed", String(isActive));
+      });
+
+      updateProjects();
+    });
+
+    filterContainer.appendChild(button);
+  });
+
+  searchInput.addEventListener("input", updateProjects);
+  updateProjects();
+}
+
 window.renderSocialLinks = renderSocialLinks;
 window.renderSkills = renderSkills;
 window.renderServices = renderServices;
 window.renderCertifications = renderCertifications;
 window.renderProjects = renderProjects;
+window.initProjectFilters = initProjectFilters;
