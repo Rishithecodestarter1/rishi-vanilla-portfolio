@@ -19,6 +19,14 @@ This portfolio avoids frameworks so the fundamentals are easy to explain in inte
 - Responsive layout
 - Accessibility states such as `aria-expanded` and `aria-live`
 
+## Files To Explain In Interviews
+
+- `index.html`: semantic structure and content landmarks.
+- `css/variables.css`: light and dark theme values.
+- `js/data.js`: portfolio content in one editable place.
+- `js/projects.js`: project rendering, category filters, search, and count text.
+- `js/contact.js`: validation plus static-site mail fallback.
+
 ## Honest Portfolio Rules
 
 - Do not add fake live demos.

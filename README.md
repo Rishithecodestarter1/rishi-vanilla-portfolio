@@ -114,3 +114,10 @@ This project is intentionally simple and readable. It shows the fundamentals beh
 - Add a connected Formspree endpoint
 - Add Lighthouse screenshots to the README
 - Add a small changelog for future portfolio updates
+
+## Interview Talking Points
+
+- The site does not need a build tool because it is a static website.
+- Repeated sections are rendered from `js/data.js`, which makes updates safer.
+- The contact form is honest: it opens email unless a real static form endpoint is connected.
+- Theme preference is saved in localStorage and restored after refresh.
