@@ -119,6 +119,8 @@ function renderCertifications() {
       link.href = certification.file;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
+      link.dataset.checkFile = "";
+      link.dataset.missingText = "Certificate File To Be Added";
       link.textContent = "Open Certificate";
       card.appendChild(link);
     } else {

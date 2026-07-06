@@ -228,6 +228,12 @@
   color: var(--brand-color);
 }
 
+.secondary-button.is-disabled {
+  color: var(--text-muted);
+  border-style: dashed;
+  pointer-events: none;
+}
+
 .hero-photo-card {
   overflow: hidden;
   border: 1px solid var(--line-color);

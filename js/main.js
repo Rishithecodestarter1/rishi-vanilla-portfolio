@@ -76,6 +76,29 @@ function initCopyEmail() {
   });
 }
 
+function initAssetFallbacks() {
+  const fileLinks = Array.from(document.querySelectorAll("[data-check-file]"));
+
+  fileLinks.forEach(async (link) => {
+    try {
+      const response = await fetch(link.href, { method: "HEAD" });
+
+      if (response.ok) {
+        return;
+      }
+    } catch (error) {
+      // If the check fails, fall through to the honest fallback state.
+    }
+
+    link.removeAttribute("href");
+    link.removeAttribute("target");
+    link.removeAttribute("download");
+    link.setAttribute("aria-disabled", "true");
+    link.textContent = link.dataset.missingText || "File To Be Added";
+    link.classList.add("is-disabled");
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   initMobileMenu();
@@ -89,6 +112,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initActiveNav();
   initBackToTop();
   initCopyEmail();
+  initAssetFallbacks();
   setCurrentYear();
 });
 
@@ -96,3 +120,4 @@ window.setCurrentYear = setCurrentYear;
 window.initActiveNav = initActiveNav;
 window.initBackToTop = initBackToTop;
 window.initCopyEmail = initCopyEmail;
+window.initAssetFallbacks = initAssetFallbacks;
