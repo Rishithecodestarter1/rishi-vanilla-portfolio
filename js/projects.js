@@ -132,7 +132,86 @@ function renderCertifications() {
   });
 }
 
+function getStatusClass(status) {
+  return status.toLowerCase().includes("planned") ? "status-badge status-planned" : "status-badge status-completed";
+}
+
+function createProjectCard(project) {
+  const card = document.createElement("article");
+  card.className = "project-card";
+  card.dataset.category = project.category;
+
+  const badgeRow = document.createElement("div");
+  badgeRow.className = "badge-row";
+  badgeRow.append(createBadge(project.status, getStatusClass(project.status)));
+  badgeRow.append(createBadge(project.category, "category-badge"));
+
+  const title = document.createElement("h3");
+  title.textContent = project.title;
+
+  const description = document.createElement("p");
+  description.className = "project-summary";
+  description.textContent = project.description;
+
+  const techList = document.createElement("div");
+  techList.className = "tech-list";
+  techList.setAttribute("aria-label", `${project.title} technology stack`);
+  project.techStack.forEach((tech) => techList.appendChild(createBadge(tech)));
+
+  const learningTitle = document.createElement("h4");
+  learningTitle.textContent = "Learning points";
+  const learningList = createList(project.learningPoints);
+
+  const actions = document.createElement("div");
+  actions.className = "project-card-actions";
+
+  if (project.github) {
+    const github = document.createElement("a");
+    github.className = "secondary-button";
+    github.href = project.github;
+    github.target = "_blank";
+    github.rel = "noopener noreferrer";
+    github.textContent = "GitHub";
+    actions.appendChild(github);
+  } else {
+    const githubFallback = document.createElement("span");
+    githubFallback.className = "coming-soon";
+    githubFallback.textContent = project.githubLabel || "GitHub Coming Soon";
+    actions.appendChild(githubFallback);
+  }
+
+  if (project.liveDemo) {
+    const liveDemo = document.createElement("a");
+    liveDemo.className = "primary-button";
+    liveDemo.href = project.liveDemo;
+    liveDemo.target = "_blank";
+    liveDemo.rel = "noopener noreferrer";
+    liveDemo.textContent = "Live Demo";
+    actions.appendChild(liveDemo);
+  } else {
+    const liveFallback = document.createElement("span");
+    liveFallback.className = "coming-soon";
+    liveFallback.textContent = project.liveLabel || "Live Demo Coming Soon";
+    actions.appendChild(liveFallback);
+  }
+
+  card.append(badgeRow, title, description, techList, learningTitle, learningList, actions);
+  return card;
+}
+
+function renderProjects(projectsToRender = window.PortfolioData.projects) {
+  const grid = document.querySelector("[data-projects-grid]");
+
+  if (!grid) {
+    return;
+  }
+
+  grid.innerHTML = "";
+  projectsToRender.forEach((project) => grid.appendChild(createProjectCard(project)));
+}
+
 window.renderSocialLinks = renderSocialLinks;
 window.renderSkills = renderSkills;
 window.renderServices = renderServices;
 window.renderCertifications = renderCertifications;
+window.renderProjects = renderProjects;
