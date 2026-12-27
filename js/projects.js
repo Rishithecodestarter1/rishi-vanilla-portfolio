@@ -150,7 +150,10 @@ function renderCertifications() {
 }
 
 function getStatusClass(status) {
-  return status.toLowerCase().includes("planned") ? "status-badge status-planned" : "status-badge status-completed";
+  const lower = status.toLowerCase();
+  return lower.includes("planned") || lower.includes("progress")
+    ? "status-badge status-planned"
+    : "status-badge status-completed";
 }
 
 function createProjectCard(project) {
@@ -252,7 +255,7 @@ function initProjectFilters() {
   const searchInput = document.querySelector("[data-project-search]");
   const countLabel = document.querySelector("[data-project-count]");
   const emptyState = document.querySelector("[data-project-empty]");
-  const categories = ["All", "Full Stack", "Backend", "Frontend", "QA", "Planned"];
+  const categories = ["All", "Full Stack", "Backend", "Frontend", "QA"];
   let activeCategory = "All";
 
   if (!filterContainer || !searchInput) {

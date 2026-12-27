@@ -44,27 +44,27 @@ window.PortfolioData = {
     {
       group: "Frontend",
       status: "Comfortable",
-      items: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "React basics", "Vite basics"],
+      items: ["HTML5", "CSS3", "JavaScript (ES6+)", "React", "Redux Toolkit", "TypeScript (Practicing)", "Vite", "Responsive Design"],
     },
     {
       group: "Backend",
       status: "Practicing",
-      items: ["Node.js", "Express.js", "REST APIs", "JWT Authentication", "Error Handling"],
+      items: ["Node.js", "Express.js", "REST APIs", "JWT Auth & Revocation", "Zod Validation", "Error Handling"],
     },
     {
       group: "Database",
       status: "Practicing",
-      items: ["MongoDB", "Mongoose", "SQL basics"],
+      items: ["PostgreSQL", "SQL Constraints & Transactions", "MongoDB", "Mongoose"],
     },
     {
-      group: "Testing and Tools",
-      status: "Comfortable",
-      items: ["Manual Testing", "Thunder Client", "Postman", "JIRA", "Git", "GitHub"],
+      group: "Testing and DevOps",
+      status: "Practicing",
+      items: ["Playwright E2E", "Vitest & Supertest", "Postman / Swagger", "ESLint", "Docker & CI", "Git & GitHub"],
     },
     {
-      group: "Currently Learning",
+      group: "Currently Mastering",
       status: "Learning",
-      items: ["TypeScript", "Cloud Deployment", "DevOps basics", "AI-assisted development"],
+      items: ["Strict TypeScript", "SQL Row Locking & Idempotency", "Cloud Deployment (Render/Vercel/Neon)", "DSA Fundamentals"],
     },
   ],
 
@@ -141,6 +141,42 @@ window.PortfolioData = {
   ],
 
   projects: [
+    {
+      title: "Techmiss3 Text Analyzer App",
+      category: "Full Stack",
+      status: "Completed",
+      description:
+        "A full-stack AI text synthesis platform where authenticated users submit 10 passages (150–250 words each) and receive one combined LLM analysis strictly capped at <=100 words in backend code and PostgreSQL constraints.",
+      techStack: ["React 19", "Vite", "Node.js", "Express", "PostgreSQL", "JWT Revocation", "Groq / Gemini SDK", "Playwright", "Docker", "GitHub Actions"],
+      github: "https://github.com/Rishithecodestarter1/text-analyzer-app",
+      liveDemo: "",
+      liveLabel: "Cloud Deploy Pending",
+      learningPoints: [
+        "Transactional SQL storage before AI calls",
+        "3-layer programmatic <=100-word output cap",
+        "Server-side JWT jti revocation & 403 isolation",
+        "OpenAPI /api-docs Swagger documentation",
+        "Unit, Supertest & Playwright E2E verification",
+      ],
+    },
+    {
+      title: "BillCraft — GST Invoicing & Payments (Active Flagship)",
+      category: "Full Stack",
+      status: "In Progress (Week 2 of 6)",
+      description:
+        "An active 6-week TypeScript B2B invoicing and payment reconciliation platform featuring integer-paise GST math (CGST+SGST vs IGST), gap-free fiscal-year numbering, and idempotent payment tracking.",
+      techStack: ["React 19", "TypeScript", "Redux Toolkit", "Node.js", "Express", "Zod", "PostgreSQL", "Vitest", "GitHub Actions"],
+      github: "",
+      githubLabel: "Private Flagship Build",
+      liveDemo: "",
+      liveLabel: "Active Build (Weeks 1–6)",
+      learningPoints: [
+        "Integer-paise arithmetic avoiding float drift",
+        "Strict TypeScript & Zod schema validation",
+        "PostgreSQL migrations & constraint design",
+        "Redux Toolkit async slices & RTL tests",
+      ],
+    },
     {
       title: "MERN YouTube Clone",
       category: "Full Stack",
@@ -250,25 +286,6 @@ window.PortfolioData = {
         "Data-driven project rendering",
         "SEO basics",
         "Static deployment workflow",
-      ],
-    },
-    {
-      title: "BhashaSub - YouTube Subtitle Generator",
-      category: "Planned",
-      status: "Planned / In Progress",
-      description:
-        "A planned full-stack project where users can paste a YouTube video link or upload/paste transcript text, then generate subtitles in Indian languages and export SRT/VTT/TXT files.",
-      techStack: ["HTML", "CSS", "JavaScript", "Node.js", "AI transcription/translation provider", "Subtitle export"],
-      github: "",
-      githubLabel: "Coming Soon",
-      liveDemo: "",
-      liveLabel: "Live Demo Coming Soon",
-      learningPoints: [
-        "AI app workflow",
-        "Indian language support",
-        "Subtitle file formats",
-        "Frontend/backend integration",
-        "Mobile-friendly product design",
       ],
     },
   ],
