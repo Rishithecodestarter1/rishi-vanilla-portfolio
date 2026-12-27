@@ -1,9 +1,8 @@
-// Portfolio content is stored here so updates do not require editing HTML.
 window.PortfolioData = {
   profile: {
     name: "Rishi Nandan Choudhary",
-    title: "Backend-leaning Full-Stack Developer",
-    location: "Bengaluru, Karnataka, India",
+    title: "Full-Stack Software Engineer",
+    location: "Bengaluru, India",
     email: "rishinandan128@gmail.com",
     phone: "+91 9993329032",
     phoneHref: "tel:+919993329032",
@@ -16,115 +15,51 @@ window.PortfolioData = {
   socialLinks: [
     {
       label: "GitHub",
-      icon: "GH",
+      iconName: "github",
       href: "https://github.com/Rishithecodestarter1",
       external: true,
     },
     {
       label: "LinkedIn",
-      icon: "in",
+      iconName: "linkedin",
       href: "https://www.linkedin.com/in/rishinandanchoudhary/",
       external: true,
     },
     {
       label: "Email",
-      icon: "@",
+      iconName: "mail",
       href: "mailto:rishinandan128@gmail.com",
-      external: false,
-    },
-    {
-      label: "Phone",
-      icon: "Ph",
-      href: "tel:+919993329032",
       external: false,
     },
   ],
 
   skills: [
     {
-      group: "Frontend",
-      status: "Comfortable",
-      items: ["HTML5", "CSS3", "JavaScript (ES6+)", "React", "Redux Toolkit", "TypeScript (Practicing)", "Vite", "Responsive Design"],
+      group: "Frontend & UI",
+      items: ["TypeScript", "JavaScript (ES6+)", "React", "Redux Toolkit", "Vite", "HTML5 & CSS3", "Responsive Design"],
     },
     {
-      group: "Backend",
-      status: "Practicing",
-      items: ["Node.js", "Express.js", "REST APIs", "JWT Auth & Revocation", "Zod Validation", "Error Handling"],
+      group: "Backend & Data",
+      items: ["Node.js", "Express.js", "PostgreSQL", "SQL Transactions & Constraints", "MongoDB & Mongoose", "REST APIs", "Zod", "JWT Revocation"],
     },
     {
-      group: "Database",
-      status: "Practicing",
-      items: ["PostgreSQL", "SQL Constraints & Transactions", "MongoDB", "Mongoose"],
-    },
-    {
-      group: "Testing and DevOps",
-      status: "Practicing",
-      items: ["Playwright E2E", "Vitest & Supertest", "Postman / Swagger", "ESLint", "Docker & CI", "Git & GitHub"],
-    },
-    {
-      group: "Currently Mastering",
-      status: "Learning",
-      items: ["Strict TypeScript", "SQL Row Locking & Idempotency", "Cloud Deployment (Render/Vercel/Neon)", "DSA Fundamentals"],
-    },
-  ],
-
-  services: [
-    {
-      icon: "UI",
-      title: "Frontend Development",
-      description:
-        "Responsive websites and clean user interfaces using HTML, CSS, JavaScript, and React fundamentals.",
-    },
-    {
-      icon: "API",
-      title: "Backend API Development",
-      description:
-        "REST API development with Node.js, Express.js, MongoDB, JWT authentication, and clean route structure.",
-    },
-    {
-      icon: "FS",
-      title: "Full-Stack Project Building",
-      description:
-        "End-to-end project building with frontend, backend, database, authentication, and documentation.",
-    },
-    {
-      icon: "QA",
-      title: "Manual Testing and QA Support",
-      description:
-        "Test cases, bug reporting, defect tracking, API testing, and quality-focused feedback.",
-    },
-    {
-      icon: "WEB",
-      title: "Portfolio and Landing Page Development",
-      description:
-        "Simple, responsive, recruiter-friendly websites for students, beginners, and small projects.",
-    },
-    {
-      icon: "AI",
-      title: "AI-Assisted Productivity Workflows",
-      description:
-        "Using Gen AI tools carefully for planning, documentation, debugging, and learning support.",
+      group: "Testing & Tooling",
+      items: ["Vitest", "Supertest", "Playwright E2E", "React Testing Library", "OpenAPI / Swagger", "ESLint", "Docker", "GitHub Actions CI"],
     },
   ],
 
   certifications: [
     {
-      title: "Executive PG in AI-Powered Full Stack Development",
-      issuer: "IIT Bangalore / IIIT-B related learning",
-      category: "Full Stack and AI",
-      file: "assets/certificates/cert-iit-bangalore.jpg",
-    },
-    {
       title: "B.Tech in Computer Science",
-      issuer: "Chhattisgarh Swami Vivekanand Technical University",
+      issuer: "Chhattisgarh Swami Vivekanand Technical University · 2020",
       category: "Degree",
       file: "assets/certificates/degree-certificate.pdf",
     },
     {
-      title: "Software Testing and Database Training",
-      issuer: "QSpiders, Bengaluru",
-      category: "Testing",
-      file: "assets/certificates/cert-qspiders.jpg",
+      title: "Executive PG in AI-Powered Full Stack Development",
+      issuer: "IIIT-Bangalore",
+      category: "Full Stack",
+      file: "assets/certificates/cert-iit-bangalore.jpg",
     },
     {
       title: "Full-Stack Web Development Internship",
@@ -133,160 +68,132 @@ window.PortfolioData = {
       file: "assets/certificates/cert-unified-mentor.jpg",
     },
     {
-      title: "Agile and Scrum Fundamentals",
+      title: "Software Testing & Database Training",
+      issuer: "QSpiders, Bengaluru",
+      category: "QA & SQL",
+      file: "assets/certificates/cert-qspiders.jpg",
+    },
+    {
+      title: "Agile & Scrum Fundamentals",
       issuer: "Coursera",
-      category: "Agile",
+      category: "Process",
       file: "assets/certificates/cert-agile-scrum.jpg",
     },
   ],
 
   projects: [
     {
-      title: "Techmiss3 Text Analyzer App",
+      title: "BillCraft — GST Invoicing & Payment Reconciliation",
+      featured: true,
       category: "Full Stack",
-      status: "Completed",
+      status: "In Active Build",
       description:
-        "A full-stack AI text synthesis platform where authenticated users submit 10 passages (150–250 words each) and receive one combined LLM analysis strictly capped at <=100 words in backend code and PostgreSQL constraints.",
-      techStack: ["React 19", "Vite", "Node.js", "Express", "PostgreSQL", "JWT Revocation", "Groq / Gemini SDK", "Playwright", "Docker", "GitHub Actions"],
-      github: "https://github.com/Rishithecodestarter1/text-analyzer-app",
-      liveDemo: "",
-      liveLabel: "Cloud Deploy Pending",
-      learningPoints: [
-        "Transactional SQL storage before AI calls",
-        "3-layer programmatic <=100-word output cap",
-        "Server-side JWT jti revocation & 403 isolation",
-        "OpenAPI /api-docs Swagger documentation",
-        "Unit, Supertest & Playwright E2E verification",
-      ],
-    },
-    {
-      title: "BillCraft — GST Invoicing & Payments (Active Flagship)",
-      category: "Full Stack",
-      status: "In Progress (Week 2 of 6)",
-      description:
-        "An active 6-week TypeScript B2B invoicing and payment reconciliation platform featuring integer-paise GST math (CGST+SGST vs IGST), gap-free fiscal-year numbering, and idempotent payment tracking.",
-      techStack: ["React 19", "TypeScript", "Redux Toolkit", "Node.js", "Express", "Zod", "PostgreSQL", "Vitest", "GitHub Actions"],
+        "B2B GST invoicing platform built with strict TypeScript, integer-paise arithmetic, multi-tenant workspace RBAC, and server-side JWT revocation.",
+      engineeringNote:
+        "Uses integer paise + basis points to prevent floating-point GST rounding drift; verified with 15 backend Supertest/Vitest specs, 9 RTL UI tests, and Playwright E2E.",
+      techStack: ["TypeScript", "React 19", "Redux Toolkit", "Express", "PostgreSQL", "Zod", "Playwright"],
       github: "",
       githubLabel: "Private Flagship Build",
       liveDemo: "",
-      liveLabel: "Active Build (Weeks 1–6)",
-      learningPoints: [
-        "Integer-paise arithmetic avoiding float drift",
-        "Strict TypeScript & Zod schema validation",
-        "PostgreSQL migrations & constraint design",
-        "Redux Toolkit async slices & RTL tests",
-      ],
+      liveLabel: "In Active Development",
+    },
+    {
+      title: "Techmiss3 Text Analyzer App",
+      featured: true,
+      category: "Full Stack",
+      status: "Completed",
+      description:
+        "Full-stack workspace validating 10 passages (150–250 words each) across React and Express before generating one combined LLM synthesis capped at <=100 words.",
+      engineeringNote:
+        "Persists validated passages in PostgreSQL before calling Groq/Gemini so upstream timeouts never lose user input, and enforces <=100 words across prompt, retry, code, and SQL CHECK constraints.",
+      techStack: ["React 19", "Node.js", "Express", "PostgreSQL", "JWT jti", "Groq / Gemini", "Playwright", "Docker", "CI"],
+      github: "https://github.com/Rishithecodestarter1/text-analyzer-app",
+      liveDemo: "",
+      liveLabel: "Verified Local + CI",
     },
     {
       title: "MERN YouTube Clone",
+      featured: false,
       category: "Full Stack",
       status: "Completed",
       description:
-        "A MERN stack capstone project with video feed, video playback, search, filters, likes/dislikes, comments, channel management, and JWT authentication.",
-      techStack: ["React", "Vite", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT", "Axios", "React Router"],
+        "Video streaming capstone with seeded multi-category catalog, search filters, likes/dislikes, comment CRUD, channel management, and JWT authentication.",
+      engineeringNote:
+        "Separates owner-protected video/channel mutations from public catalog queries and includes a CLI JWT secret generator & verification script.",
+      techStack: ["React", "Vite", "React Router", "Axios", "Node.js", "Express", "MongoDB", "JWT"],
       github: "https://github.com/Rishithecodestarter1/InternShala-Youtube-Project",
       liveDemo: "",
-      liveLabel: "Live Demo Coming Soon",
-      learningPoints: [
-        "Full-stack folder structure",
-        "JWT authentication",
-        "Video and comment APIs",
-        "React state and routing",
-        "Backend/frontend connection",
-      ],
+      liveLabel: "Source on GitHub",
     },
     {
-      title: "ShoppyGlobe E-Commerce Backend API",
+      title: "ShoppyGlobe E-Commerce REST API",
+      featured: false,
       category: "Backend",
       status: "Completed",
       description:
-        "A Node.js and Express REST API for an e-commerce app with MongoDB, Mongoose models, product routes, user authentication, and JWT-protected cart operations.",
-      techStack: ["Node.js", "Express.js", "MongoDB", "Mongoose", "JWT", "bcryptjs", "dotenv", "cors", "Thunder Client"],
+        "Node.js and Express backend API with Mongoose models for products, users, authentication, and JWT-protected shopping cart mutations.",
+      engineeringNote:
+        "Centralizes Express error handling and cart ownership checks verified against MongoDB.",
+      techStack: ["Node.js", "Express", "MongoDB", "Mongoose", "JWT", "bcryptjs"],
       github: "https://github.com/Rishithecodestarter1/Shoppyglobe",
       liveDemo: "",
-      liveLabel: "Live Demo Coming Soon",
-      learningPoints: [
-        "REST API design",
-        "Authentication and authorization",
-        "Cart CRUD operations",
-        "Error handling",
-        "API testing",
-      ],
+      liveLabel: "Source on GitHub",
     },
     {
       title: "Junior Developer Training Coach",
+      featured: false,
       category: "Full Stack",
       status: "Completed",
       description:
-        "A beginner-friendly full-stack learning app that helps career switchers and students build daily proof through learning tickets, bug logs, flashcards, project tracking, GitHub habits, and a 90-day roadmap.",
-      techStack: ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT"],
+        "MERN learning tracker built around daily engineering tickets, bug logs, flashcards, and structured project checkpoints.",
+      engineeringNote:
+        "Combines Zod/middleware schema validation with full CRUD endpoints across MongoDB collections.",
+      techStack: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB", "JWT"],
       github: "https://github.com/Rishithecodestarter1/junior-developer-training-coach",
       liveDemo: "",
-      liveLabel: "Live Demo Coming Soon",
-      learningPoints: [
-        "Protected dashboard",
-        "CRUD features",
-        "Learning roadmap data",
-        "MERN app structure",
-        "Real-world student-focused product thinking",
-      ],
+      liveLabel: "Source on GitHub",
     },
     {
-      title: "EV Charging Slot Booking System",
+      title: "EV Charging Slot Booking",
+      featured: false,
       category: "Frontend",
       status: "Completed",
       description:
-        "A frontend web app for EV charging bunk management where admins manage bunks and slots, and users can search nearby bunks, view availability, book slots, and cancel bookings.",
-      techStack: [
-        "HTML5",
-        "CSS3",
-        "JavaScript ES Modules",
-        "Firebase Authentication",
-        "Firestore",
-        "Firebase Storage",
-        "Firebase Hosting",
-        "Google Maps JavaScript API",
-      ],
+        "Role-separated EV bunk management interface where operators configure slots and drivers locate nearby stations and manage bookings.",
+      engineeringNote:
+        "Enforces a 1-hour cancellation cutoff and integrates Google Maps markers with Firebase Auth and Firestore rules.",
+      techStack: ["HTML5", "CSS3", "JavaScript ES Modules", "Firebase", "Google Maps API"],
       github: "https://github.com/Rishithecodestarter1/ev-charging-booking",
       liveDemo: "",
-      liveLabel: "Live Demo Coming Soon",
-      learningPoints: [
-        "Firebase authentication",
-        "Role-based user/admin flow",
-        "Firestore data modeling",
-        "Google Maps integration",
-        "Static frontend deployment",
-      ],
+      liveLabel: "Source on GitHub",
     },
     {
-      title: "Intervue QA Task",
+      title: "Intervue QA Automation Task",
+      featured: false,
       category: "QA",
       status: "Completed",
       description:
-        "A QA-focused project showing setup discipline, test task structure, and practical software testing workflow.",
-      techStack: ["Python", "QA Testing", "Manual Testing Workflow", "Documentation"],
+        "Automated Python login and search verification script paired with documented locators and execution results.",
+      engineeringNote:
+        "Isolates page locators cleanly and documents step-by-step pass verification.",
+      techStack: ["Python", "Web Automation", "QA Reporting"],
       github: "https://github.com/Rishithecodestarter1/Intervue_QA_Task",
       liveDemo: "",
-      liveLabel: "Live Demo Coming Soon",
-      learningPoints: ["QA setup", "Testing discipline", "Documentation", "Bug-focused thinking"],
+      liveLabel: "Source on GitHub",
     },
     {
       title: "Personal Developer Portfolio",
+      featured: false,
       category: "Frontend",
       status: "Completed",
       description:
-        "A responsive portfolio website built to present my skills, projects, certificates, contact details, and career direction in a clean recruiter-friendly format.",
-      techStack: ["HTML5", "CSS3", "Vanilla JavaScript", "GitHub Pages"],
+        "Zero-framework static portfolio built with semantic HTML, modular CSS custom properties, and vanilla JavaScript modules hosted on GitHub Pages.",
+      engineeringNote:
+        "Data-driven DOM rendering, persistent light/dark theme preference, keyboard-accessible mobile drawer, and zero external runtime libraries.",
+      techStack: ["HTML5", "CSS3", "Vanilla JS", "GitHub Pages"],
       github: "https://github.com/Rishithecodestarter1/rishi-vanilla-portfolio",
       liveDemo: "https://rishithecodestarter1.github.io/rishi-vanilla-portfolio/",
-      liveLabel: "Live Portfolio",
-      learningPoints: [
-        "Responsive design",
-        "DOM manipulation",
-        "Data-driven project rendering",
-        "SEO basics",
-        "Static deployment workflow",
-      ],
+      liveLabel: "Live Site",
     },
   ],
 };

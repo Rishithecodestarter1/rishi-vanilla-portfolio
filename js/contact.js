@@ -15,10 +15,7 @@ function isValidEmail(email) {
 
 function setFieldError(fieldName, message) {
   const error = document.querySelector(`[data-error-for="${fieldName}"]`);
-
-  if (error) {
-    error.textContent = message;
-  }
+  if (error) error.textContent = message;
 }
 
 function clearFieldErrors() {
@@ -31,7 +28,7 @@ function validateContactForm(values) {
   const errors = {};
 
   if (values.name.length < 2) {
-    errors.name = "Please enter your name with at least 2 characters.";
+    errors.name = "Please enter your name (at least 2 characters).";
   }
 
   if (!isValidEmail(values.email)) {
@@ -39,11 +36,11 @@ function validateContactForm(values) {
   }
 
   if (values.subject.length < 3) {
-    errors.subject = "Please enter a subject with at least 3 characters.";
+    errors.subject = "Please enter a short subject.";
   }
 
   if (values.message.length < 10) {
-    errors.message = "Please enter a message with at least 10 characters.";
+    errors.message = "Please enter a message (at least 10 characters).";
   }
 
   return errors;
@@ -51,10 +48,7 @@ function validateContactForm(values) {
 
 function showFormMessage(message, isError = false) {
   const formMessage = document.querySelector("[data-form-message]");
-
-  if (!formMessage) {
-    return;
-  }
+  if (!formMessage) return;
 
   formMessage.textContent = message;
   formMessage.classList.toggle("is-error", isError);
@@ -92,33 +86,21 @@ async function submitToFormspree(values) {
 function renderContactDetails() {
   const { profile } = window.PortfolioData;
   const container = document.querySelector("[data-contact-details]");
-
-  if (!container) {
-    return;
-  }
+  if (!container) return;
 
   container.innerHTML = `
     <article class="contact-item">
-      <span class="contact-icon" aria-hidden="true">@</span>
-      <div class="contact-item-body">
-        <h3>Email</h3>
-        <p><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a></p>
-        <button class="copy-button" type="button" data-copy-email>Copy Email</button>
-      </div>
+      <h3>Email</h3>
+      <p><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a></p>
+      <button class="copy-button" type="button" data-copy-email>Copy Email</button>
     </article>
     <article class="contact-item">
-      <span class="contact-icon" aria-hidden="true">Ph</span>
-      <div class="contact-item-body">
-        <h3>Phone</h3>
-        <p><a class="contact-link" href="${profile.phoneHref}">${profile.phone}</a></p>
-      </div>
+      <h3>Phone</h3>
+      <p><a class="contact-link" href="${profile.phoneHref}">${profile.phone}</a></p>
     </article>
     <article class="contact-item">
-      <span class="contact-icon" aria-hidden="true">Loc</span>
-      <div class="contact-item-body">
-        <h3>Location</h3>
-        <p>${profile.location}</p>
-      </div>
+      <h3>Location</h3>
+      <p>${profile.location}</p>
     </article>
   `;
 }
@@ -126,10 +108,7 @@ function renderContactDetails() {
 function initContactForm() {
   const form = document.querySelector("[data-contact-form]");
   const submitButton = document.querySelector("[data-submit-button]");
-
-  if (!form) {
-    return;
-  }
+  if (!form) return;
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -149,26 +128,22 @@ function initContactForm() {
       return;
     }
 
-    if (submitButton) {
-      submitButton.disabled = true;
-    }
+    if (submitButton) submitButton.disabled = true;
 
     try {
       if (FORMSPREE_ENDPOINT) {
         await submitToFormspree(values);
-        showFormMessage("Message sent through the connected form service.");
+        showFormMessage("Message sent successfully.");
         form.reset();
       } else {
         window.location.href = buildMailtoUrl(values);
-        showFormMessage("Opening your email app with the message ready to send.");
+        showFormMessage("Opening your mail app with the message ready to send.");
       }
-    } catch (error) {
-      showFormMessage("Something went wrong. Please email me directly.", true);
+    } catch {
+      showFormMessage("Could not open form service. Please email directly.", true);
     }
 
-    if (submitButton) {
-      submitButton.disabled = false;
-    }
+    if (submitButton) submitButton.disabled = false;
   });
 }
 

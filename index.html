@@ -3,24 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfolio of Rishi Nandan Choudhary, a backend-leaning full-stack developer building React, Node.js, Express, MongoDB, REST API, QA, and AI-assisted web projects." />
+    <meta
+      name="description"
+      content="Rishi Nandan Choudhary — Full-stack software engineer in Bengaluru building TypeScript, React, Node.js, and PostgreSQL web applications."
+    />
     <meta name="author" content="Rishi Nandan Choudhary" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#2563eb" />
+    <meta name="theme-color" content="#faf9f6" />
 
-    <meta property="og:title" content="Rishi Nandan Choudhary | Full-Stack Developer Portfolio" />
-    <meta property="og:description" content="Explore Rishi's full-stack, backend, frontend, QA, and AI-assisted web development projects." />
+    <meta property="og:title" content="Rishi Nandan Choudhary — Full-Stack Engineer" />
+    <meta
+      property="og:description"
+      content="TypeScript, React, Node.js, and PostgreSQL projects, architecture notes, and credentials."
+    />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="assets/images/site-preview.png" />
     <meta property="og:url" content="https://Rishithecodestarter1.github.io/rishi-vanilla-portfolio/" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Rishi Nandan Choudhary | Full-Stack Developer Portfolio" />
-    <meta name="twitter:description" content="Full-stack developer portfolio with React, Node.js, MongoDB, REST API, QA, and Vanilla JavaScript projects." />
+    <meta name="twitter:title" content="Rishi Nandan Choudhary — Full-Stack Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full-stack web projects built with TypeScript, React, Node.js, Express, PostgreSQL, and Playwright."
+    />
     <meta name="twitter:image" content="assets/images/site-preview.png" />
 
     <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
     <link rel="canonical" href="https://Rishithecodestarter1.github.io/rishi-vanilla-portfolio/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="css/styles.css" />
 
     <script type="application/ld+json">
@@ -33,7 +50,7 @@
           "https://github.com/Rishithecodestarter1",
           "https://www.linkedin.com/in/rishinandanchoudhary/"
         ],
-        "jobTitle": "Full-Stack Developer",
+        "jobTitle": "Full-Stack Software Engineer",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Bengaluru",
@@ -43,216 +60,304 @@
       }
     </script>
 
-    <title>Rishi Nandan Choudhary | Full-Stack Developer Portfolio</title>
+    <title>Rishi Nandan Choudhary — Full-Stack Engineer</title>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header" id="site-header">
       <nav class="container nav-shell" aria-label="Primary navigation">
-        <a class="brand" href="#home" aria-label="Go to home section">
-          <span class="brand-mark" aria-hidden="true">R</span>
-          <span>Rishi Portfolio</span>
+        <a class="brand" href="#home" aria-label="Rishi Nandan Choudhary home">
+          <span class="brand-name">rishi choudhary</span>
+          <span class="brand-role mono">~/bengaluru</span>
         </a>
 
         <div class="nav-actions">
-          <button class="theme-toggle" type="button" aria-label="Switch to dark theme" data-theme-toggle>
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark theme"
+            data-theme-toggle
+          >
+            <span class="theme-dot" aria-hidden="true"></span>
             <span data-theme-toggle-text>Dark</span>
           </button>
-          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu" data-menu-toggle>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+            aria-label="Open navigation menu"
+            data-menu-toggle
+          >
             <span class="menu-lines" aria-hidden="true"></span>
           </button>
         </div>
 
         <ul class="nav-links" id="primary-menu" data-nav-menu>
-          <li><a href="#home" data-nav-link>Home</a></li>
+          <li><a href="#projects" data-nav-link>Work</a></li>
+          <li><a href="#skills" data-nav-link>Stack</a></li>
           <li><a href="#about" data-nav-link>About</a></li>
-          <li><a href="#skills" data-nav-link>Skills</a></li>
-          <li><a href="#services" data-nav-link>Services</a></li>
-          <li><a href="#certifications" data-nav-link>Certifications</a></li>
-          <li><a href="#projects" data-nav-link>Projects</a></li>
           <li><a href="#contact" data-nav-link>Contact</a></li>
         </ul>
       </nav>
     </header>
 
     <main id="main-content">
-      <section class="hero-section section-block" id="home" aria-labelledby="hero-title">
+      <section class="hero-section" id="home" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="hero-greeting">Hi, I'm</p>
-            <h1 id="hero-title">Rishi Nandan Choudhary</h1>
-            <h2>Backend-leaning Full-Stack Developer</h2>
-            <p class="hero-description">
-              I build responsive web interfaces, REST APIs, authentication flows, and practical full-stack projects. I am focused on writing readable code, improving my fundamentals, testing my work, and building projects that solve real problems.
+            <p class="availability-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Bengaluru, India · Open to Full-Stack / SDE-1 roles</span>
             </p>
 
+            <h1 id="hero-title">
+              Full-stack software built for clarity, correctness, and real users.
+            </h1>
+
+            <p class="hero-description">
+              I'm <strong>Rishi Nandan Choudhary</strong>, a Computer Science graduate working across
+              TypeScript, React, Redux Toolkit, Node.js, Express, and PostgreSQL. I focus on clean
+              relational schemas, explicit error handling, and end-to-end automated testing.
+            </p>
+
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="primary-button" href="#projects">Explore Work</a>
+              <a
+                class="secondary-button"
+                href="assets/certificates/resume.pdf"
+                download="Rishi-Nandan-Choudhary-Resume.pdf"
+              >
+                Download Resume
+              </a>
+            </div>
+
             <div class="social-links" data-social-links aria-label="Social links"></div>
-
-            <div class="hero-actions" aria-label="Hero actions">
-              <a class="primary-button" href="#projects">View Projects</a>
-              <a class="secondary-button" href="assets/certificates/resume.pdf" download="Rishi-Nandan-Choudhary-Resume.pdf" data-check-file data-missing-text="Resume File To Be Added">Download Resume</a>
-              <a class="secondary-button" href="#contact">Contact Me</a>
-            </div>
           </div>
 
-          <figure class="hero-photo-card">
-            <img src="assets/images/profile.jpeg" alt="Rishi Nandan Choudhary profile photo" class="hero-photo" width="960" height="1280" />
+          <figure class="hero-photo-frame">
+            <img
+              src="assets/images/profile.jpeg"
+              alt="Rishi Nandan Choudhary"
+              class="hero-photo"
+              width="960"
+              height="1280"
+            />
+            <figcaption class="photo-caption mono">
+              B.Tech CSE · TypeScript · Node.js · PostgreSQL
+            </figcaption>
           </figure>
-        </div>
-      </section>
-
-      <section class="section-block about-section" id="about" aria-labelledby="about-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="section-label">About</p>
-            <h2 id="about-title">Learning by building practical projects.</h2>
-          </div>
-
-          <div class="about-grid">
-            <figure class="about-photo-card">
-              <img src="assets/images/profile.jpeg" alt="Rishi Nandan Choudhary smiling profile photo" class="about-photo" width="960" height="1280" />
-            </figure>
-
-            <div class="about-content">
-              <h3>Practical full-stack learner with a backend focus.</h3>
-              <p>
-                I am a Computer Science graduate rebuilding my software development career through practical full-stack projects. I enjoy learning by building small, understandable features and improving them step by step.
-              </p>
-              <p>
-                My current focus is HTML, CSS, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express.js, PostgreSQL, MongoDB, REST APIs, authentication, automated testing (Vitest/Playwright), Docker, Git/GitHub, and CI workflows.
-              </p>
-              <p>
-                I also have interest in QA workflows and Gen AI tools because they help me think more clearly about product quality, debugging, and faster development.
-              </p>
-              <div class="info-list">
-                <p><strong>Location:</strong> Bengaluru, Karnataka, India</p>
-                <p><strong>Languages:</strong> Hindi, English, Chhattisgarhi, Bhojpuri</p>
-                <p><strong>Interests:</strong> Badminton, gaming, learning, travelling</p>
-              </div>
-              <a class="secondary-button about-resume" href="assets/certificates/resume.pdf" download="Rishi-Nandan-Choudhary-Resume.pdf" data-check-file data-missing-text="Resume File To Be Added">Download Resume</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-block section-soft" id="skills" aria-labelledby="skills-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="section-label">Skills</p>
-            <h2 id="skills-title">Grouped skills without fake percentages.</h2>
-          </div>
-          <div class="skills-grid" data-skills-grid></div>
-        </div>
-      </section>
-
-      <section class="section-block" id="services" aria-labelledby="services-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="section-label">Services</p>
-            <h2 id="services-title">Ways I can contribute.</h2>
-          </div>
-          <div class="services-grid" data-services-grid></div>
-        </div>
-      </section>
-
-      <section class="section-block section-soft" id="certifications" aria-labelledby="certifications-title">
-        <div class="container">
-          <div class="section-heading">
-            <p class="section-label">Certifications</p>
-            <h2 id="certifications-title">Education and training records.</h2>
-          </div>
-          <div class="certifications-grid" data-certifications-grid></div>
         </div>
       </section>
 
       <section class="section-block" id="projects" aria-labelledby="projects-title">
         <div class="container">
           <div class="section-heading">
-            <p class="section-label">Projects</p>
-            <h2 id="projects-title">Real projects and honest status.</h2>
+            <p class="section-index mono">01 / Selected Work</p>
+            <div class="section-heading-row">
+              <h2 id="projects-title">Projects I've built and tested</h2>
+              <p class="section-note">
+                Real repositories with honest deployment status—no inflated claims or placeholder demos.
+              </p>
+            </div>
           </div>
 
           <div class="project-tools" aria-label="Project filters">
             <div class="filter-buttons" data-filter-buttons></div>
-            <label class="search-label" for="project-search">Search projects</label>
-            <input id="project-search" class="project-search" type="search" placeholder="Search projects by name, tech, or keyword..." data-project-search />
-            <p class="project-count" data-project-count aria-live="polite"></p>
+            <div class="search-wrap">
+              <label class="sr-only" for="project-search">Search projects</label>
+              <input
+                id="project-search"
+                class="project-search"
+                type="search"
+                placeholder="Filter by stack or keyword..."
+                data-project-search
+              />
+              <span class="project-count mono" data-project-count aria-live="polite"></span>
+            </div>
           </div>
 
           <div class="projects-grid" data-projects-grid></div>
-          <p class="empty-state" data-project-empty hidden>No matching projects found. Try a different keyword.</p>
+          <p class="empty-state" data-project-empty hidden>
+            No matching projects found. Try clearing the search filter.
+          </p>
         </div>
       </section>
 
-      <section class="section-block section-contact" id="contact" aria-labelledby="contact-title">
+      <section class="section-block section-tinted" id="skills" aria-labelledby="skills-title">
         <div class="container">
           <div class="section-heading">
-            <p class="section-label">Contact</p>
-            <h2 id="contact-title">Let's connect about work, projects, or feedback.</h2>
+            <p class="section-index mono">02 / Engineering Stack</p>
+            <div class="section-heading-row">
+              <h2 id="skills-title">Tools &amp; fundamentals I ship with</h2>
+              <p class="section-note">
+                Focused on maintainable JavaScript/TypeScript codebases, SQL data integrity, and test verification.
+              </p>
+            </div>
+          </div>
+
+          <div class="skills-grid" data-skills-grid></div>
+
+          <div class="credentials-block" id="certifications" aria-labelledby="certifications-title">
+            <div class="credentials-header">
+              <h3 id="certifications-title">Education &amp; Credentials</h3>
+              <span class="mono credentials-sub">Verified documents</span>
+            </div>
+            <div class="certifications-list" data-certifications-grid></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="about" aria-labelledby="about-title">
+        <div class="container about-layout">
+          <div class="section-heading">
+            <p class="section-index mono">03 / Background</p>
+            <h2 id="about-title">How I approach engineering</h2>
+          </div>
+
+          <div class="about-columns">
+            <div class="about-prose">
+              <p>
+                I completed my B.Tech in Computer Science in 2020 and have spent recent projects
+                moving deliberately beyond surface-level tutorials into real production mechanics:
+                normalized PostgreSQL constraints, transaction isolation, JWT revocation lists,
+                and automated test suites that catch regressions early.
+              </p>
+              <p>
+                I enjoy backend-leaning full-stack work where UI responsiveness and server-side
+                correctness meet—making sure forms validate cleanly in the browser while APIs still
+                defend every boundary on the server.
+              </p>
+            </div>
+
+            <dl class="facts-table">
+              <div class="fact-row">
+                <dt>Location</dt>
+                <dd>Bengaluru, India</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Degree</dt>
+                <dd>B.Tech Computer Science (2020)</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Core Stack</dt>
+                <dd>TypeScript, React, Node.js, PostgreSQL</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Verification</dt>
+                <dd>Vitest, Supertest, Playwright E2E, CI</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block section-tinted" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-index mono">04 / Contact</p>
+            <div class="section-heading-row">
+              <h2 id="contact-title">Get in touch</h2>
+              <p class="section-note">
+                Open to junior software engineer, full-stack, and QA automation opportunities.
+              </p>
+            </div>
           </div>
 
           <div class="contact-grid">
-            <div>
             <div class="contact-details" data-contact-details></div>
-          </div>
 
-          <form class="contact-form" data-contact-form novalidate>
-            <p class="form-note">This form opens your email app if the static form service is not connected yet.</p>
+            <form class="contact-form" data-contact-form novalidate>
+              <p class="form-note">
+                Direct message opens your default mail client with details prefilled.
+              </p>
 
-            <div class="field-group">
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error" />
-              <p class="field-error" id="name-error" data-error-for="name"></p>
-            </div>
+              <div class="field-group">
+                <label for="name">Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  placeholder="Your name"
+                  aria-describedby="name-error"
+                />
+                <p class="field-error" id="name-error" data-error-for="name"></p>
+              </div>
 
-            <div class="field-group">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
-              <p class="field-error" id="email-error" data-error-for="email"></p>
-            </div>
+              <div class="field-group">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="you@company.com"
+                  aria-describedby="email-error"
+                />
+                <p class="field-error" id="email-error" data-error-for="email"></p>
+              </div>
 
-            <div class="field-group">
-              <label for="subject">Subject</label>
-              <input id="subject" name="subject" type="text" required minlength="3" aria-describedby="subject-error" />
-              <p class="field-error" id="subject-error" data-error-for="subject"></p>
-            </div>
+              <div class="field-group">
+                <label for="subject">Subject</label>
+                <input
+                  id="subject"
+                  name="subject"
+                  type="text"
+                  required
+                  minlength="3"
+                  placeholder="Role or project inquiry"
+                  aria-describedby="subject-error"
+                />
+                <p class="field-error" id="subject-error" data-error-for="subject"></p>
+              </div>
 
-            <div class="field-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="6" required minlength="10" aria-describedby="message-error"></textarea>
-              <p class="field-error" id="message-error" data-error-for="message"></p>
-            </div>
+              <div class="field-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  minlength="10"
+                  placeholder="Share a quick note..."
+                  aria-describedby="message-error"
+                ></textarea>
+                <p class="field-error" id="message-error" data-error-for="message"></p>
+              </div>
 
-            <button class="primary-button submit-button" type="submit" data-submit-button>Send Message</button>
-            <p class="form-message" data-form-message role="status" aria-live="polite"></p>
-          </form>
+              <button class="primary-button submit-button" type="submit" data-submit-button>
+                Send Message
+              </button>
+              <p class="form-message" data-form-message role="status" aria-live="polite"></p>
+            </form>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-grid">
-        <div>
-          <h2>Rishi Nandan Choudhary</h2>
-          <p>Static portfolio built with HTML, CSS, Vanilla JavaScript, and GitHub Pages.</p>
-        </div>
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; <span data-current-year>2026</span> Rishi Nandan Choudhary · Built with vanilla HTML, CSS &amp; JS
+        </p>
         <nav aria-label="Footer navigation" class="footer-links">
+          <a href="#projects">Work</a>
+          <a href="#skills">Stack</a>
           <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="https://github.com/Rishithecodestarter1" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/rishinandanchoudhary/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </nav>
-        <div class="footer-actions">
-          <a class="text-link" href="assets/certificates/resume.pdf" download="Rishi-Nandan-Choudhary-Resume.pdf" data-check-file data-missing-text="Resume File To Be Added">Resume</a>
-          <a class="text-link" href="mailto:rishinandan128@gmail.com">Email</a>
-          <p>&copy; <span data-current-year>2026</span> Rishi Nandan Choudhary.</p>
-        </div>
       </div>
     </footer>
 
-    <button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top>Top</button>
+    <button class="back-to-top mono" type="button" aria-label="Back to top" data-back-to-top>
+      ↑ Top
+    </button>
 
     <script src="js/data.js" defer></script>
     <script src="js/utils.js" defer></script>
