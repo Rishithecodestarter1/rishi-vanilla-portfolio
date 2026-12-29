@@ -88,9 +88,9 @@ window.PortfolioData = {
       category: "Full Stack",
       status: "In Active Build",
       description:
-        "B2B GST invoicing platform built with strict TypeScript, integer-paise arithmetic, multi-tenant workspace RBAC, and server-side JWT revocation.",
+        "B2B GST invoicing platform with integer-paise arithmetic, multi-tenant RBAC, atomic FY sequential numbering, idempotent payment tracking, and public client portals.",
       engineeringNote:
-        "Uses integer paise + basis points to prevent floating-point GST rounding drift; verified with 15 backend Supertest/Vitest specs, 9 RTL UI tests, and Playwright E2E.",
+        "Locks invoice counters via PostgreSQL FOR UPDATE, deduplicates retries via Idempotency-Key headers, and passes 19 backend Vitest/Supertest specs, 13 RTL UI tests, and Playwright E2E.",
       techStack: ["TypeScript", "React 19", "Redux Toolkit", "Express", "PostgreSQL", "Zod", "Playwright"],
       github: "",
       githubLabel: "Private Flagship Build",
