@@ -103,10 +103,10 @@ window.PortfolioData = {
       category: "Full Stack",
       status: "Completed",
       description:
-        "Full-stack workspace validating 10 passages (150–250 words each) across React and Express before generating one combined LLM synthesis capped at <=100 words.",
+        "Full-stack workspace validating 10 passages (150–250 words each) across React and Express, generating a <=100-word synthesis plus stateful multi-turn Gemini follow-up Q&A.",
       engineeringNote:
-        "Persists validated passages in PostgreSQL before calling Groq/Gemini so upstream timeouts never lose user input, and enforces <=100 words across prompt, retry, code, and SQL CHECK constraints.",
-      techStack: ["React 19", "Node.js", "Express", "PostgreSQL", "JWT jti", "Groq / Gemini", "Playwright", "Docker", "CI"],
+        "Persists passages before calling Groq/Gemini, chains follow-ups with Interactions API previous_interaction_id and PostgreSQL re-seeding, and passes 17 backend, 3 frontend, and Playwright E2E checks.",
+      techStack: ["React 19", "Node.js", "Express", "PostgreSQL", "JWT jti", "Gemini Interactions API", "Playwright", "CI"],
       github: "https://github.com/Rishithecodestarter1/text-analyzer-app",
       liveDemo: "",
       liveLabel: "Verified Local + CI",

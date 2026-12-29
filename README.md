@@ -1,42 +1,27 @@
 # Rishi Vanilla Portfolio
 
-A recruiter-friendly static portfolio for **Rishi Nandan Choudhary**, built with only HTML5, CSS3, Vanilla JavaScript, Git, and static deployment.
+Personal software engineering portfolio for **Rishi Nandan Choudhary**, built with semantic HTML5, modular Vanilla CSS, Vanilla JavaScript modules, and GitHub Pages.
 
-Live demo: `https://rishithecodestarter1.github.io/rishi-vanilla-portfolio/`
+Live site: `https://rishithecodestarter1.github.io/rishi-vanilla-portfolio/`
 
 ![Portfolio preview](assets/images/site-preview.png)
 
-## Features
+## Highlights
 
-- One-page portfolio with hero, about, skills, services, certifications, projects, contact, and footer sections
-- Visual style based on the original `portfolio-submission` design: blue/white palette, soft cards, rounded profile image panels, and clean section spacing
-- Light/dark theme toggle with localStorage
-- Accessible mobile menu with Escape key support
-- Data-driven skills, services, certifications, and project cards
-- Project category filters and live search
-- Contact form validation with Formspree-ready setup and mailto fallback
-- Copy email button, active navigation link on scroll, and back-to-top button
-- SEO metadata, Open Graph, Twitter card, JSON-LD, robots, and sitemap
-- No React, Vite, Tailwind, Bootstrap, jQuery, TypeScript, CDN icon library, or build step
-
-## Source Assets And Privacy
-
-The public assets come from the safe old portfolio folder, `portfolio-submission`:
-
-- `profile.jpeg`
-- `resume.pdf`
-- Degree certificate
-- Four training/certificate images
-
-Private files outside `portfolio-submission` are intentionally excluded. The portfolio uses city-level location only and does not publish a full residential address.
+- Editorial single-page layout with Hero, Selected Projects, Engineering Focus, About, Training & Credentials, and Contact sections
+- Clean off-white paper daylight mode (`#FAF9F6`) with slate dark mode (`#111315`) persisted in `localStorage`
+- Inline crisp vector SVG icons, monospace metadata labels, and expandable engineering notes (`Details ->`)
+- Filterable and searchable project catalog rendered from `js/data.js`
+- Accessible mobile navigation drawer with `Escape` key closing and keyboard focus management
+- Honest contact workflow: validates input client-side, copies direct email cleanly, or opens a prefilled mail draft unless Formspree is configured
+- Zero frontend frameworks, icon CDNs, or bundler runtime dependencies
 
 ## Tech Stack
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Git and GitHub
-- GitHub Pages, Netlify, or Vercel static hosting
+- HTML5 (semantic landmarks + Open Graph / JSON-LD metadata)
+- CSS3 (`variables.css`, `base.css`, `layout.css`, `components.css`, `responsive.css`)
+- Vanilla JavaScript (modular files under `js/`)
+- GitHub Pages (with `.nojekyll` and `sitemap.xml`)
 
 ## Folder Structure
 
@@ -46,6 +31,7 @@ rishi-vanilla-portfolio/
 |-- README.md
 |-- LICENSE
 |-- .gitignore
+|-- .nojekyll
 |-- robots.txt
 |-- sitemap.xml
 |-- css/
@@ -74,36 +60,18 @@ rishi-vanilla-portfolio/
 
 ## Run Locally
 
-Open `index.html` directly, use VS Code Live Server, or run any static server from the project root.
+Open `index.html` with VS Code Live Server or serve the root directory statically:
 
 ```bash
 python -m http.server 5173
 ```
 
-Then open `http://localhost:5173`.
+Then visit `http://localhost:5173`.
 
 ## Customize Content
 
-Edit `js/data.js` to update profile details, skills, services, certifications, and projects. Keep `liveDemo` empty unless a real deployed project URL exists.
+Edit `js/data.js` to update profile metadata, project entries, focus areas, and credentials. Keep `liveDemo` empty unless a genuine deployed URL exists.
 
-## Connect Formspree
+## Deployment Notes
 
-Open `js/contact.js` and replace:
-
-```js
-const FORMSPREE_ENDPOINT = "";
-```
-
-with your Formspree endpoint. If it stays empty, the form opens a prefilled email draft.
-
-## Deployment
-
-GitHub Pages, Netlify, and Vercel steps are in [docs/DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md).
-
-## Interview Talking Points
-
-- The site does not need a build tool because it is a static website.
-- Repeated sections are rendered from `js/data.js`, which makes updates safer.
-- The visual design follows the older portfolio while the interactions are implemented with cleaner vanilla JavaScript.
-- The contact form is honest: it opens email unless a real static form endpoint is connected.
-- Theme preference is saved in localStorage and restored after refresh.
+GitHub Pages, Netlify, and Vercel static deployment steps are documented in [docs/DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md).
