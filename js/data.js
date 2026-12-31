@@ -88,9 +88,9 @@ window.PortfolioData = {
       category: "Full Stack",
       status: "In Active Build",
       description:
-        "B2B GST invoicing platform with integer-paise arithmetic, multi-tenant RBAC, atomic FY sequential numbering, idempotent payment tracking, and public client portals.",
+        "B2B GST invoicing platform with integer-paise arithmetic, multi-tenant RBAC, atomic FY sequential numbering, idempotent payment tracking, CSV register export, and public portals.",
       engineeringNote:
-        "Locks invoice counters via PostgreSQL FOR UPDATE, deduplicates retries via Idempotency-Key headers, and passes 19 backend Vitest/Supertest specs, 13 RTL UI tests, and Playwright E2E.",
+        "Locks invoice counters via PostgreSQL FOR UPDATE, deduplicates retries via Idempotency-Key, sanitizes CSV exports, and passes 24 backend specs, 14 RTL tests, and Playwright E2E CI.",
       techStack: ["TypeScript", "React 19", "Redux Toolkit", "Express", "PostgreSQL", "Zod", "Playwright"],
       github: "",
       githubLabel: "Private Flagship Build",
